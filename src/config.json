@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "updated": "2026-12-09",
+  "player": {
+    "defaultServer": 1,
+    "hideBarsMs": 4000,
+    "weakThresholdKbps": 1800,
+    "weakMaxHeight": 480,
+    "weakMaxBitrate": 1200000,
+    "minBufferMs": 3000,
+    "maxBufferMs": 30000,
+    "playbackBufferMs": 1200,
+    "rebufferMs": 2500,
+    "sameUrlRetries": 1,
+    "autoFallbackServer": true,
+    "connectTimeoutMs": 8000,
+    "readTimeoutMs": 12000,
+    "tabSelectors": [
+      ".albaplayer_name a",
+      "[data-path]",
+      "[data-server]",
+      "[data-stream]",
+      ".server-tabs a",
+      ".server-tabs button",
+      ".servers a",
+      ".server-list a",
+      "ul.servers li a"
+    ],
+    "playlistSuffixes": ["hlv", "tvv", "hls", "live", "stream", "master"],
+    "adHosts": ["llvpn.com", "rtmark.net", "luugy.com", "onclckds.com", "profitableratecpm.com"]
+  },
+  "match": {
+    "baseUrl": "https://tvsiir.co/",
+    "yesterdayPath": "yesterday-matches/",
+    "todayPath": "today-matches/",
+    "tomorrowPath": "tomorrow-matches/",
+    "refreshSeconds": 30,
+    "cardSelector": "div.AY_Match",
+    "homeSelector": ".MT_Team.TM1 .TM_Name",
+    "awaySelector": ".MT_Team.TM2 .TM_Name",
+    "homeLogoSelector": ".MT_Team.TM1 .TM_Logo img",
+    "awayLogoSelector": ".MT_Team.TM2 .TM_Logo img",
+    "timeSelector": ".MT_Time",
+    "timeAttr": "data-start",
+    "statusSelector": ".MT_Stat",
+    "resultSelector": ".MT_Result .RS-goals",
+    "linkSelector": "a[href]",
+    "maskSelector": ".MT_Mask",
+    "infoSelector": ".MT_Info li span"
+  },
+  "ui": {
+    "announcement": "تم تفعيل التحديث عن بُعد: أي تعديل على إعدادات البث أو السيرفرات سيصل تلقائياً عند فتح التطبيق أو الضغط على زر التحديث، دون تثبيت نسخة جديدة.",
+    "announcementId": "remote-config-v1-2026-12-09",
+    "resizeDefault": 0,
+    "showServerChips": true
+  }
+}
