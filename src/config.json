@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-09",
   "player": {
     "defaultServer": 1,
@@ -26,9 +26,50 @@
       ".server-list a",
       "ul.servers li a"
     ],
-    "playlistSuffixes": ["hlv", "tvv", "hls", "live", "stream", "master"],
-    "adHosts": ["llvpn.com", "rtmark.net", "luugy.com", "onclckds.com", "profitableratecpm.com"],
-    "resolverScript": ""
+    "playlistSuffixes": [
+      "hlv",
+      "tvv",
+      "hls",
+      "live",
+      "stream",
+      "master"
+    ],
+    "adHosts": [
+      "llvpn.com",
+      "rtmark.net",
+      "luugy.com",
+      "onclckds.com",
+      "profitableratecpm.com"
+    ],
+    "resolverScript": "",
+    "userAgent": "Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/537.36 (KHTML, like Gecko) 85.0.4183.93/6.0 TV Safari/537.36",
+    "referer": "",
+    "forceReferer": false,
+    "blockPatterns": [
+      "(?i)(/ads?/|advert|popunder|popup|prebid|vast|vpaid|adserv|adzone|adslot|tag\\.min|llvpn|rtmark|luugy|onclck|profitablerate|highperformance|doubleclick|googlesyndication|googleadservices|googletagmanager|google-analytics|adsterra|popads|propellerads|facebook\\.com/tr)"
+    ],
+    "blockHosts": [],
+    "blockMediaSegments": true,
+    "muteMedia": true,
+    "playerGlobals": [
+      "_player"
+    ],
+    "playerSelectors": [
+      "#rmpPlayer",
+      ".rmp-container",
+      "video[src]",
+      "video source[src]"
+    ],
+    "playerUrlPatterns": [
+      "player",
+      "embed",
+      "hard",
+      "stream"
+    ],
+    "playlistExtensions": [
+      "m3u8",
+      "m3u"
+    ]
   },
   "match": {
     "baseUrl": "https://tvsiir.co/",
@@ -47,11 +88,14 @@
     "resultSelector": ".MT_Result .RS-goals",
     "linkSelector": "a[href]",
     "maskSelector": ".MT_Mask",
-    "infoSelector": ".MT_Info li span"
+    "infoSelector": ".MT_Info li span",
+    "baseUrls": [],
+    "userAgent": "",
+    "pageMarker": "AY_Match"
   },
   "ui": {
-    "announcement": "تم تفعيل التحديث عن بُعد: أي تعديل على إعدادات البث أو السيرفرات سيصل تلقائياً عند فتح التطبيق أو الضغط على زر التحديث، دون تثبيت نسخة جديدة.",
-    "announcementId": "remote-config-v1-2026-12-09",
+    "announcement": "تم تفعيل الحماية الصارمة من الإعلانات والتحديث التلقائي: لا تظهر إعلانات داخل التطبيق، ويتم تحديث دومين الموقع وUA والمرجع تلقائياً عند الحاجة.",
+    "announcementId": "remote-config-v2-2026-12-09",
     "resizeDefault": 0,
     "showServerChips": true
   }
