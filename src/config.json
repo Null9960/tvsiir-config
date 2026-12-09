@@ -49,7 +49,7 @@
       "(?i)(/ads?/|advert|popunder|popup|prebid|vast|vpaid|adserv|adzone|adslot|tag\\.min|llvpn|rtmark|luugy|onclck|profitablerate|highperformance|doubleclick|googlesyndication|googleadservices|googletagmanager|google-analytics|adsterra|popads|propellerads|facebook\\.com/tr)"
     ],
     "blockHosts": [],
-    "blockMediaSegments": true,
+    "blockMediaSegments": false,
     "muteMedia": true,
     "playerGlobals": [
       "_player"
