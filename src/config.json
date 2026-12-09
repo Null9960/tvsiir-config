@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "updated": "2026-12-09",
   "player": {
     "defaultServer": 1,
@@ -106,7 +106,13 @@
     "pageUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
     "embedUserAgent": "Mozilla/5.0 (SMART-TV; Linux; Tizen 6.0) AppleWebKit/537.36 (KHTML, like Gecko) 85.0.4183.93/6.0 TV Safari/537.36",
     "embedUserAgentMobile": "Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36",
-    "streamReferer": "https://reportswop.net/"
+    "streamReferer": "https://reportswop.net/",
+    "hqHosts": [
+      "https://www.hq-7.st",
+      "https://hq-7.st",
+      "https://www.hq-8.st",
+      "https://www.hq-9.st"
+    ]
   },
   "ui": {
     "announcement": "",
