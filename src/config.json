@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updated": "2026-12-09",
   "player": {
     "defaultServer": 1,
@@ -96,8 +96,8 @@
     "pageMarker": "AY_Match"
   },
   "ui": {
-    "announcement": "تم تفعيل الحماية الصارمة من الإعلانات والتحديث التلقائي: لا تظهر إعلانات داخل التطبيق، ويتم تحديث دومين الموقع وUA والمرجع تلقائياً عند الحاجة.",
-    "announcementId": "remote-config-v2-2026-12-09",
+    "announcement": "",
+    "announcementId": "",
     "resizeDefault": 0,
     "showServerChips": true
   }
