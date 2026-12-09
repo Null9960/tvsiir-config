@@ -36,3 +36,6 @@ then jsDelivr).
 - Every field is optional; omitted values fall back to the built-in defaults.
 - The app clamps unsafe values (buffer sizes, timeouts, server index, retries).
 - The signature prevents a compromised mirror from changing player rules.
+- `player.resolverScript` is an optional signed JS hook run once per page in the hidden WebView
+  (before the generic probe). It can set `window.__playerSrc`, add `data-path` attributes, or
+  click tabs. This is the last-resort OTA hook for site changes that selectors cannot express.

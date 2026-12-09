@@ -27,7 +27,8 @@
       "ul.servers li a"
     ],
     "playlistSuffixes": ["hlv", "tvv", "hls", "live", "stream", "master"],
-    "adHosts": ["llvpn.com", "rtmark.net", "luugy.com", "onclckds.com", "profitableratecpm.com"]
+    "adHosts": ["llvpn.com", "rtmark.net", "luugy.com", "onclckds.com", "profitableratecpm.com"],
+    "resolverScript": ""
   },
   "match": {
     "baseUrl": "https://tvsiir.co/",
