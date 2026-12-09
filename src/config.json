@@ -69,7 +69,8 @@
     "playlistExtensions": [
       "m3u8",
       "m3u"
-    ]
+    ],
+    "blockIframes": true
   },
   "match": {
     "baseUrl": "https://tvsiir.co/",
