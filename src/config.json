@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "updated": "2026-12-10",
   "player": {
     "defaultServer": 1,
@@ -137,6 +137,11 @@
       "https://livehd.win/"
     ],
     "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    "maxStreams": 10
+    "maxStreams": 10,
+    "relay": "https://tvsiir-panel-13d8b2.afamia.workers.dev/r?k=a3d786b30d146a1606eac425548d1216ea3505546839847e",
+    "relayHosts": [
+      "yashoot.cfd",
+      "syria-player.info"
+    ]
   }
 }
