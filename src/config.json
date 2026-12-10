@@ -1,6 +1,6 @@
 {
-  "version": 6,
-  "updated": "2026-12-09",
+  "version": 7,
+  "updated": "2026-12-10",
   "player": {
     "defaultServer": 1,
     "hideBarsMs": 4000,
@@ -72,7 +72,17 @@
       "mpd"
     ],
     "blockIframes": true,
-    "videoEnhance": true
+    "videoEnhance": true,
+    "smartTransport": true,
+    "smartRetry": 2,
+    "decoderFallback": true,
+    "initialEstimateFromLink": true,
+    "weakMinBufferMs": 8000,
+    "weakMaxBufferMs": 45000,
+    "weakPlaybackBufferMs": 2000,
+    "weakRebufferMs": 6000,
+    "weakTargetBufferBytes": 0,
+    "weakFpsCap": 30
   },
   "match": {
     "baseUrl": "https://tvsiir.co/",
