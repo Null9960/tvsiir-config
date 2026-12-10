@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "updated": "2026-12-10",
   "player": {
     "defaultServer": 1,
@@ -131,11 +131,11 @@
     "resizeDefault": 0,
     "showServerChips": true
   },
-  "presse": {
+  "syria": {
     "baseUrls": [
-      "https://yallapressetv.com/"
+      "https://syriailive.live/"
     ],
     "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    "maxStreams": 8
+    "maxStreams": 10
   }
 }
