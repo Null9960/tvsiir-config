@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "updated": "2026-12-10",
   "player": {
     "defaultServer": 1,
@@ -133,7 +133,8 @@
   },
   "syria": {
     "baseUrls": [
-      "https://syriailive.live/"
+      "https://syriailive.live/",
+      "https://livehd.win/"
     ],
     "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
     "maxStreams": 10
