@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "updated": "2026-12-11",
   "player": {
     "defaultServer": 1,
@@ -129,8 +129,15 @@
     "announcement": "",
     "announcementId": "",
     "resizeDefault": 0,
-    "showServerChips": true
+    "showServerChips": true,
+    "appLabel": ""
   },
+  "hub": {
+    "url": "wss://tvsiir-panel-13d8b2.afamia.workers.dev/hub",
+    "key": "7585ea5050dc49387f3587e845c50c4bdeade8f6cae74963",
+    "enabled": true
+  },
+  "dynamicSources": [],
   "syria": {
     "baseUrls": [
       "https://syriailive.live/",
