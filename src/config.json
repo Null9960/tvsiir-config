@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "updated": "2026-12-11",
+  "version": 63,
+  "updated": "2026-12-14",
   "player": {
     "defaultServer": 1,
     "hideBarsMs": 4000,
@@ -85,7 +85,7 @@
     "weakFpsCap": 30
   },
   "match": {
-    "baseUrl": "https://tvsiir.co/",
+    "baseUrl": "https://tvsiiir.co/",
     "yesterdayPath": "yesterday-matches/",
     "todayPath": "today-matches/",
     "tomorrowPath": "tomorrow-matches/",
@@ -102,7 +102,10 @@
     "linkSelector": "a[href]",
     "maskSelector": ".MT_Mask",
     "infoSelector": ".MT_Info li span",
-    "baseUrls": [],
+    "baseUrls": [
+      "https://tvsiiir.co/",
+      "https://tvsiir.co/"
+    ],
     "userAgent": "",
     "pageMarker": "AY_Match"
   },
