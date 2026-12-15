@@ -2,7 +2,7 @@
   "version": 63,
   "updated": "2026-12-14",
   "player": {
-    "defaultServer": 1,
+    "defaultServer": 0,
     "hideBarsMs": 4000,
     "weakThresholdKbps": 1800,
     "weakMaxHeight": 480,
