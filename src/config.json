@@ -155,9 +155,9 @@
     ]
   },
   "appUpdate": {
-    "versionCode": 45,
-    "url": "https://raw.githubusercontent.com/Null9960/tvsiir-config/main/apk/AhmadTV-2.7.3.apk",
-    "sha256": "0fa81afe8dfbd110156555c9a71e8aeda0e61722119e625934852b5211085dac",
-    "notes": "تحديث 2.7.3: إصلاح مصادر الترفيه (CimaNow/Bristege/LarozaTv/EgyDead/FaselHD/Shoffree) وواجهتها وأيقونات التشغيل، إصلاح بث ياسين، حذف AnimeSlayer وDrama World ومصدر العبودي بالكامل، وتسمية Oscar TV بأيقونته."
+    "versionCode": 47,
+    "url": "https://raw.githubusercontent.com/Null9960/tvsiir-config/main/apk/AhmadTV-2.7.5.apk",
+    "sha256": "075e068eccb22d42e7cada835e479bfbc32d92e183bc1c28bb33801bf0d142b6",
+    "notes": "تحديث 2.7.5: إصلاح الأحداث المباشرة (مصدر 1 مع DNS الحاجب، كل بثوث مصدر 3، إضافة LiveKora وأحداث ياسين، دمج بطاقات المصادر بالاسم أو الشعار، تشغيل مباشر وفتح فوري)، وسيرفر 1 يجمع بثوث اللوحة وOscar TV وياسين TV مع لوغو beIN ورفع حد المصادر."
   }
 }
