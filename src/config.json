@@ -155,9 +155,9 @@
     ]
   },
   "appUpdate": {
-    "versionCode": 43,
-    "url": "https://raw.githubusercontent.com/Null9960/tvsiir-config/main/apk/AhmadTV-2.7.1.apk",
-    "sha256": "938fffe3905a50ed780a4fc1c97fc98cdf8e09558854d6972903de449d348985",
-    "notes": "تحديث 2.7.1: إصلاح أيقونات المفضلة/المشاهدة، إزالة MyCima وCinemaBox وMovieBox، إصلاح ياسين ومصادر الترفيه (FaselHD، CimaNow، Shoffree، EgyDead، Bristege، LarozaTv، AnimeSlayer، DramaWorld) وتبديل مصدر البث تلقائياً عند التعطل."
+    "versionCode": 44,
+    "url": "https://raw.githubusercontent.com/Null9960/tvsiir-config/main/apk/AhmadTV-2.7.2.apk",
+    "sha256": "9b7f46f2d550a81dd0421598845c102735c2d1fc1a133f1f5bb01f88f995cc9c",
+    "notes": "تحديث 2.7.2: إصلاحات المصادر والواجهة والأيقونات + التحديث التلقائي."
   }
 }
