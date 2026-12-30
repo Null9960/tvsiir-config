@@ -1,5 +1,5 @@
 {
-  "version": 63,
+  "version": 64,
   "updated": "2026-12-14",
   "player": {
     "defaultServer": 0,
@@ -155,9 +155,9 @@
     ]
   },
   "appUpdate": {
-    "versionCode": 44,
-    "url": "https://raw.githubusercontent.com/Null9960/tvsiir-config/main/apk/AhmadTV-2.7.2.apk",
-    "sha256": "9b7f46f2d550a81dd0421598845c102735c2d1fc1a133f1f5bb01f88f995cc9c",
-    "notes": "تحديث 2.7.2: إصلاحات المصادر والواجهة والأيقونات + التحديث التلقائي."
+    "versionCode": 45,
+    "url": "https://raw.githubusercontent.com/Null9960/tvsiir-config/main/apk/AhmadTV-2.7.3.apk",
+    "sha256": "0fa81afe8dfbd110156555c9a71e8aeda0e61722119e625934852b5211085dac",
+    "notes": "تحديث 2.7.3: إصلاح مصادر الترفيه (CimaNow/Bristege/LarozaTv/EgyDead/FaselHD/Shoffree) وواجهتها وأيقونات التشغيل، إصلاح بث ياسين، حذف AnimeSlayer وDrama World ومصدر العبودي بالكامل، وتسمية Oscar TV بأيقونته."
   }
 }
