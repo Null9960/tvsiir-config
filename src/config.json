@@ -153,5 +153,11 @@
       "yashoot.cfd",
       "syria-player.info"
     ]
+  },
+  "appUpdate": {
+    "versionCode": 42,
+    "url": "https://raw.githubusercontent.com/Null9960/tvsiir-config/main/apk/AhmadTV-2.7.0.apk",
+    "sha256": "f5a1012c61df06c7ffc4d9f2d7493e70ada79d762e61530fad83a48f337a3298",
+    "notes": "تحديث 2.7.0: إصلاح مصادر الترفيه وإضافة 8 مصادر (Bristege، LarozaTv، EgyDead، MyCima، CinemaBox، MovieBox، AnimeSlayer، DramaWorld)، إصلاح ياسين ومحطات البث، ترتيب التبويبات، زر التحديث، تمييز المشاهدة، التحديث التلقائي."
   }
 }
