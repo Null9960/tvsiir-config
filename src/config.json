@@ -155,9 +155,9 @@
     ]
   },
   "appUpdate": {
-    "versionCode": 47,
-    "url": "https://raw.githubusercontent.com/Null9960/tvsiir-config/main/apk/AhmadTV-2.7.5.apk",
-    "sha256": "075e068eccb22d42e7cada835e479bfbc32d92e183bc1c28bb33801bf0d142b6",
-    "notes": "تحديث 2.7.5: إصلاح الأحداث المباشرة (مصدر 1 مع DNS الحاجب، كل بثوث مصدر 3، إضافة LiveKora وأحداث ياسين، دمج بطاقات المصادر بالاسم أو الشعار، تشغيل مباشر وفتح فوري)، وسيرفر 1 يجمع بثوث اللوحة وOscar TV وياسين TV مع لوغو beIN ورفع حد المصادر."
+    "versionCode": 48,
+    "url": "https://raw.githubusercontent.com/Null9960/tvsiir-config/main/apk/AhmadTV-2.7.6.apk",
+    "sha256": "512a07144f53037363e5f44a63b2df908a0e5e394b85d740ac3956b55f96ec95",
+    "notes": "تحديث 2.7.6: إضافة مصادر ترفيهية جديدة (Drama World، Krmzy، WitAnime، Cinema Plus، Akwam، Tuk TV، Qisat TV، Shahid MBC، Cima4U، LodyNet، ArabSeed، Alooy) مع أقسامها وتصنيفاتها وبوستراتها، إضافة Vavoo لمحطات beIN في سيرفر 1، تغيير اسم Oscar TV السفلي إلى أفلام ومسلسلات، والانتقال الفوري للسيرفر التالي عند فشل التشغيل بدل الانتظار."
   }
 }
