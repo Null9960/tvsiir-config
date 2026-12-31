@@ -157,7 +157,7 @@
   "appUpdate": {
     "versionCode": 48,
     "url": "https://raw.githubusercontent.com/Null9960/tvsiir-config/main/apk/AhmadTV-2.7.6.apk",
-    "sha256": "512a07144f53037363e5f44a63b2df908a0e5e394b85d740ac3956b55f96ec95",
+    "sha256": "9854243b92d0dbd8ebe835213bb043385eeed8581a5e5d9607172a73d0f6dac7",
     "notes": "تحديث 2.7.6: إضافة مصادر ترفيهية جديدة (Drama World، Krmzy، WitAnime، Cinema Plus، Akwam، Tuk TV، Qisat TV، Shahid MBC، Cima4U، LodyNet، ArabSeed، Alooy) مع أقسامها وتصنيفاتها وبوستراتها، إضافة Vavoo لمحطات beIN في سيرفر 1، تغيير اسم Oscar TV السفلي إلى أفلام ومسلسلات، والانتقال الفوري للسيرفر التالي عند فشل التشغيل بدل الانتظار."
   }
 }
